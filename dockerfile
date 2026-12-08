@@ -14,7 +14,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 EXPOSE 5000
 
 # Define environment variable
-ENV FLASK_APP = app.py
+ENV FLASK_APP=app.py
 
 
 # run the flask app
